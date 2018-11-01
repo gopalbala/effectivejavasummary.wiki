@@ -13,3 +13,6 @@ Advantages
 Disadvantages
 1. Subclassing (classes without public or protected constructors cannot be subclassed)
 2. Discovery of factory methods (clear documentation is required)
+
+# Consider builder when constructor has many parameters
+# Enforce the singleton property with private constructor or an enum type
